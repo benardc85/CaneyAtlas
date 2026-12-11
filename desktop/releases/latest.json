@@ -1,104 +1,104 @@
 {
-  "version": "0.0.19",
+  "version": "0.0.20",
   "channel": "stable",
-  "pub_date": "2026-12-11T20:13:23.179Z",
+  "pub_date": "2026-12-11T20:39:59.344Z",
   "mandatory": false,
   "minOsVersion": {
     "windows": "Windows 10 (1809+)",
     "linux": "Ubuntu 22.04 / Fedora 39+",
     "macos": "macOS 11.0 Big Sur+"
   },
-  "notes": "Actualización Caney Atlas v0.0.19",
+  "notes": "Actualización Caney Atlas v0.0.20",
   "highlights": [
-    "Paquete actualizado a v0.0.19"
+    "Paquete actualizado a v0.0.20"
   ],
   "platforms": {
     "linux-x86_64": {
-      "version": "0.0.19",
+      "version": "0.0.20",
       "signature": "",
-      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_amd64.deb",
-      "sha256": "ef9d20d56470107cd5764bccd1ff10e16e90b03d4649ba58f92533981b3aa192",
-      "sizeBytes": 12437922,
+      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_amd64.deb",
+      "sha256": "8bd1fb7568b2418918c518cc1b143f7e90849993d05904cffaf22e298c7c959f",
+      "sizeBytes": 12697286,
       "format": "deb",
-      "fileName": "Caney Atlas_0.0.19_amd64.deb"
+      "fileName": "Caney Atlas_0.0.20_amd64.deb"
     },
     "darwin-aarch64": {
-      "version": "0.0.19",
+      "version": "0.0.20",
       "signature": "",
-      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_aarch64.dmg",
-      "sha256": "8966f96c963f7c6e29ec4633ed76475355cab64feb71785a819f5ecd50f02ef9",
-      "sizeBytes": 15967655,
+      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_aarch64.dmg",
+      "sha256": "0ecf36a2b9062b9c58ccf4058a4f75a1f552d3a1620b8d9910c535846ef2b7f1",
+      "sizeBytes": 16246975,
       "format": "dmg",
-      "fileName": "Caney Atlas_0.0.19_aarch64.dmg"
+      "fileName": "Caney Atlas_0.0.20_aarch64.dmg"
     },
     "windows-x86_64": {
-      "version": "0.0.19",
+      "version": "0.0.20",
       "signature": "",
-      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_x64-setup.exe",
-      "sha256": "48baefd001388238b1b0c47c5a21f8d2bcee1d3fa3328dc2d073556dd63f9eb1",
-      "sizeBytes": 7721285,
+      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_x64-setup.exe",
+      "sha256": "d83ba274e87f8d0b6471359a0a5fcee08643a2e64e4ef6c3a914d22aa27d2558",
+      "sizeBytes": 7898590,
       "format": "exe",
-      "fileName": "Caney Atlas_0.0.19_x64-setup.exe"
+      "fileName": "Caney Atlas_0.0.20_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "version": "0.0.19",
+      "version": "0.0.20",
       "signature": "",
-      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_x64.dmg",
-      "sha256": "9bbd6af0611243e658be01b037ae3c1f7158b44102fbd6cc796341511c32a729",
-      "sizeBytes": 16525437,
+      "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_x64.dmg",
+      "sha256": "b82a484a858c34fe42eb4218ed5fa8ddf97fc1d832adf1f169258ef1ac0187c4",
+      "sizeBytes": 16802507,
       "format": "dmg",
-      "fileName": "Caney Atlas_0.0.19_x64.dmg"
+      "fileName": "Caney Atlas_0.0.20_x64.dmg"
     }
   },
   "downloads": {
     "linux-x86_64": [
       {
         "format": "rpm",
-        "fileName": "Caney Atlas-0.0.19-1.x86_64.rpm",
-        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas-0.0.19-1.x86_64.rpm",
-        "sizeBytes": 12442543,
-        "sha256": "26041a2a6422252d16882f82445ca425ea80a07792c7a0bf1c8a7e59e7d9f56b"
+        "fileName": "Caney Atlas-0.0.20-1.x86_64.rpm",
+        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas-0.0.20-1.x86_64.rpm",
+        "sizeBytes": 12702207,
+        "sha256": "811a917289818531c235a626b94bf27f7b8bb8d69fd5aa4620b45e6c7e9ef574"
       },
       {
         "format": "AppImage",
-        "fileName": "Caney Atlas_0.0.19_amd64.AppImage",
-        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_amd64.AppImage",
-        "sizeBytes": 89975288,
-        "sha256": "2f7cd47a535a4686df24dca065b8633ac959ad40b2bff29cf7d32565571eeeaf"
+        "fileName": "Caney Atlas_0.0.20_amd64.AppImage",
+        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_amd64.AppImage",
+        "sizeBytes": 90212856,
+        "sha256": "28215e51d9c23ca591ec27fed6baba8f905aeec3427fe0956258d773ad0b4e0e"
       },
       {
         "format": "deb",
-        "fileName": "Caney Atlas_0.0.19_amd64.deb",
-        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_amd64.deb",
-        "sizeBytes": 12437922,
-        "sha256": "ef9d20d56470107cd5764bccd1ff10e16e90b03d4649ba58f92533981b3aa192"
+        "fileName": "Caney Atlas_0.0.20_amd64.deb",
+        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_amd64.deb",
+        "sizeBytes": 12697286,
+        "sha256": "8bd1fb7568b2418918c518cc1b143f7e90849993d05904cffaf22e298c7c959f"
       }
     ],
     "darwin-aarch64": [
       {
         "format": "dmg",
-        "fileName": "Caney Atlas_0.0.19_aarch64.dmg",
-        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_aarch64.dmg",
-        "sizeBytes": 15967655,
-        "sha256": "8966f96c963f7c6e29ec4633ed76475355cab64feb71785a819f5ecd50f02ef9"
+        "fileName": "Caney Atlas_0.0.20_aarch64.dmg",
+        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_aarch64.dmg",
+        "sizeBytes": 16246975,
+        "sha256": "0ecf36a2b9062b9c58ccf4058a4f75a1f552d3a1620b8d9910c535846ef2b7f1"
       }
     ],
     "windows-x86_64": [
       {
         "format": "exe",
-        "fileName": "Caney Atlas_0.0.19_x64-setup.exe",
-        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_x64-setup.exe",
-        "sizeBytes": 7721285,
-        "sha256": "48baefd001388238b1b0c47c5a21f8d2bcee1d3fa3328dc2d073556dd63f9eb1"
+        "fileName": "Caney Atlas_0.0.20_x64-setup.exe",
+        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_x64-setup.exe",
+        "sizeBytes": 7898590,
+        "sha256": "d83ba274e87f8d0b6471359a0a5fcee08643a2e64e4ef6c3a914d22aa27d2558"
       }
     ],
     "darwin-x86_64": [
       {
         "format": "dmg",
-        "fileName": "Caney Atlas_0.0.19_x64.dmg",
-        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.19/Caney.Atlas_0.0.19_x64.dmg",
-        "sizeBytes": 16525437,
-        "sha256": "9bbd6af0611243e658be01b037ae3c1f7158b44102fbd6cc796341511c32a729"
+        "fileName": "Caney Atlas_0.0.20_x64.dmg",
+        "url": "https://github.com/benardc85/CaneyAtlas/releases/download/v0.0.20/Caney.Atlas_0.0.20_x64.dmg",
+        "sizeBytes": 16802507,
+        "sha256": "b82a484a858c34fe42eb4218ed5fa8ddf97fc1d832adf1f169258ef1ac0187c4"
       }
     ]
   }
